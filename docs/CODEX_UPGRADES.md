@@ -97,3 +97,45 @@ See the official [CLI update behavior](https://learn.chatgpt.com/docs/developer-
 [configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference)
 and [speed settings](https://learn.chatgpt.com/docs/agent-configuration/speed).
 Application behavior and rollback should be revalidated for the actual version.
+
+## Change the model of an attached native Debug console
+
+**Purpose:** distinguish the shared Feishu model catalogue from the binary and
+settings of the exact attached terminal (for example, an optional Debug console).
+An upgraded catalogue does
+not prove that this native terminal was upgraded. A deferred native rollout
+can fail and reconnect the old version while the other bots remain healthy.
+
+**Prerequisites:** verify the pinned native frontend, its existing backend and
+exact thread. Check that backend's own catalogue and generated protocol schema.
+Do not direct managed-host startup code at a native attachment.
+
+**Use:** on a compatible native terminal, set the current conversation with
+`/model gpt-6.2-astra --reasoning=high`, then check `/status`. This is native CLI
+syntax; the managed Feishu command remains `/model MODEL EFFORT`.
+
+If the native backend predates the requested model or settings-update method,
+an authorized operator must first finish its checkpointed upgrade. A bounded
+watcher may wait for the current reply's upload and delivery and an idle,
+empty-input console. It then upgrades only the pinned frontend/backend pair,
+preserves Fast/Ultrafast and the conversation, and applies the explicit model
+and effort. Require an exact-thread settings acknowledgement and observation
+of the new selection before announcing success. New owner settings or a stop
+cancel an older handoff; unknown outcomes must not be retried blindly.
+
+**Expected result:** subsequent turns use the selected model and effort.
+The active inference finishes with its original model. The Feishu receiver and
+unrelated conversations remain running.
+
+**Verification:** inspect the private native completion receipt separately from
+managed-fleet acceptance. The maintained development record dated 2026-12-08
+reports an earlier native attempt rolled back after a five-second cold
+`thread/read` timeout. That is an attributed upstream observation, not a live
+check repeated by this public release operator. Allow bounded extra time for
+large historical threads; an expired read is not proof that the thread was lost.
+Retain original attempts and rollback evidence privately.
+
+**Limits:** preparing or arming a watcher is not completion. Catalogue listing
+and a settings acknowledgement do not test inference access. The shipped native
+attachment path rejects Feishu model writes; this operator procedure does not
+activate a new relay adapter or change the configured defaults.

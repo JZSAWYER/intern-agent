@@ -1,7 +1,7 @@
 {
   "schema": "intern-agent.source-candidate.v1",
   "purpose": "Exact reviewed public product inventory, independent of the VSIX allowlist",
-  "source_commit": "42b111f745f5adef85b872de58004777af9bd637",
+  "source_commit": "3b149923449d57c9e32988796672893026192076",
   "history_imported": false,
   "ownership_approved": true,
   "license_approved": true,
@@ -38,13 +38,13 @@
     },
     {
       "path": "NOTICE",
-      "sha256": "b178f5b18b59ae93d5257bbf339a35543a945f45df32ce7188952cf9ddf03029",
+      "sha256": "563836249f625eaf37f5c958edfef8888db9865369733cf173d34a848d925142",
       "rights": "approved_for_distribution",
       "provenance": "owner-authorized-product-release"
     },
     {
       "path": "README.md",
-      "sha256": "8761a61a2e705c69ed8d3c39023e3e6dbedee0862cab20ce98ee8fe3d22e8833",
+      "sha256": "193c294f1663c119d66129249ccedc9302f6c3743e33bd0ea9594b1eae39c669",
       "provenance": "maintained-source",
       "rights": "approved_for_distribution",
       "original_sha256": "44868df17cbd609a0dd23a0e9244f4ebabe329003cb7e11d6ebd843684b2b099",
@@ -96,10 +96,10 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "11b1e593f4ebc85993e4933328ab6fbf6c2488613585e5520237bd6be97b8db5",
+      "sha256": "e3d92e99db48f1b276bd3092f84d90ace30bea8a9395e0fbcdbc2931d5321cb0",
       "provenance": "maintained-source",
       "rights": "approved_for_distribution",
-      "original_sha256": "d0ba6ed08a61ed884c8ee1fbdb858440107d2bd98431c2f2b81f8b98249b5639",
+      "original_sha256": "a5f6a15e461f4acda35df62eb97b1c2f0e1aeeaaa265a5853939d81038fd9927",
       "locally_modified": true
     },
     {
@@ -112,10 +112,10 @@
     },
     {
       "path": "docs/CODEX_UPGRADES.md",
-      "sha256": "bcbbfc9286120dc30f799b4f5bb4b801f256a303282f99d38af83392215d576f",
+      "sha256": "78b7491968157365340e67236575826a1bf080fd16416a654e73918a27d54561",
       "rights": "approved_for_distribution",
       "provenance": "maintained-source",
-      "original_sha256": "c2d15aab6d1b5964452a26779d303fa0cc82ed97b549d3b7ce62f5c55f8e1ace",
+      "original_sha256": "d6f7d9f86b0438b39bacc847c850d07d1a6404fd71b926b878da568bca8ebda9",
       "locally_modified": true
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "path": "docs/DEPLOYMENT_PARITY.md",
-      "sha256": "04e39301e7b931202369e96bd432c1c75b9e4c09acca28955d0df2d8f14d5f04",
+      "sha256": "8cd2145820d5ee370e9039e837d0eb69b581524d538579e6974d08771d748a89",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
@@ -168,7 +168,7 @@
     },
     {
       "path": "docs/DISTRIBUTION.md",
-      "sha256": "47cc9f7506d38533da3b0c346de4ae939d767f1c7d14d0e19b0d4601a2030cff",
+      "sha256": "dc63ca95a58f17b868b5a6e2e12d4c3339d055d5daafcaf00892eae3cad00f76",
       "provenance": "maintained-source",
       "rights": "approved_for_distribution",
       "original_sha256": "0e4247ec5e55b9042381e360893339e6e2270252b35633b8e96e3aac3390ffd1",
@@ -192,10 +192,10 @@
     },
     {
       "path": "docs/FEATURE_GUIDE.md",
-      "sha256": "a880bf97be11b34dcf13a96a9d59f1a1cf694b17dd04014b3df9fd275cdc95c0",
+      "sha256": "b0c608971cc81434c95b61520bbe286cc242f2ba8fde632db5ddf04437c461b5",
       "provenance": "maintained-source",
       "rights": "approved_for_distribution",
-      "original_sha256": "19f676c4b2cc9ccca0840e8c9d64cc1e20a8ec0329f0a3fc6cb265aac5939326",
+      "original_sha256": "efd73e34acfa14c91e16b6daec26627562553c5b213020a9e69113f5c53f34c3",
       "locally_modified": true
     },
     {
@@ -216,7 +216,7 @@
     },
     {
       "path": "docs/FRONTEND_READINESS.md",
-      "sha256": "6e37ea4a5c73ab1ce2c274c44fcd8f3eb28a293c0ad280b83c66e548e303901e",
+      "sha256": "d974bd8dfadb4f8ba05e4c4875dadcb9793e37f1a25c15fb440afdc01eab538a",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
@@ -244,7 +244,7 @@
     },
     {
       "path": "docs/LICENSING_PROVENANCE.md",
-      "sha256": "bfc120a959b75e9ae194ac810a668f560a94b077aeeacf2299c6b0f55bd1045b",
+      "sha256": "8d6542b465c14f2fe73a03f95b77098794de8f02486359b6273ece865406fdbb",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
@@ -258,13 +258,13 @@
     },
     {
       "path": "docs/OPEN_SOURCE_AUDIT.md",
-      "sha256": "7f1be660ce2eb7b5151ff50ea07e369597c7ad57ee8891cc0f09a4e68fdf3c50",
+      "sha256": "0b35e2b4dcb1e466cf63079956d6739cca4cec81b9d74a705d51bb5d80ed3cbb",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
     {
       "path": "docs/OPEN_SOURCE_HANDOFF.md",
-      "sha256": "634e852836be3900f78a4b61faa24a85720826610f78e28cad8bfa9f9fc31418",
+      "sha256": "0ad1db9426d5878f1178e9dfd9bec3465d7fc42cbec9613a2b91f89893e38277",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
@@ -382,7 +382,7 @@
     },
     {
       "path": "docs/SOURCE_MANIFEST.md",
-      "sha256": "1d9a6a33ccce25c997aecf9c50561b6691f33b628bf5a0e33673390ba828e040",
+      "sha256": "dd08381934ffa6bbeb763b7d8523b286459bfc6fd17326b27e96f5eb053e6410",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
@@ -420,7 +420,7 @@
     },
     {
       "path": "extension/package.json",
-      "sha256": "259fac1f766ccc7ae928a3e34c35ac7077feab34c4f2da5394a7ccef1bc1cdd0",
+      "sha256": "3d3a0ce971152c2cc91dcdfbc190493f24731a2c9bb9a8d96efce6f3d3cedb46",
       "provenance": "maintained-source",
       "rights": "approved_for_distribution",
       "original_sha256": "cf96888dc1d6ec1f40b7ef30aec71dd95fe7ad45231a439a1aebe961156ff930",
@@ -1030,11 +1030,11 @@
       "path": "release-product.json",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution",
-      "sha256": "d2d7e7ead22339dff0cfe8dbae6115bb5f16d4fe709455abbd8cabe1cfcc7d83"
+      "sha256": "4809f255be76f67e98d31d02c99ed4b8f8b88e9b0fc9bdbba6c88e754192e296"
     },
     {
       "path": "release-runtime.json",
-      "sha256": "8f8542eefe2f064452e3c700a640bec590b6892684ca941b71d8fc6fe3a50a5e",
+      "sha256": "c339e61b41babf864e7f7f9f959588ae535c7ccacc3ac117ea0dd9d856c7c2fb",
       "provenance": "owner-authorized-product-release",
       "rights": "approved_for_distribution"
     },
@@ -1660,13 +1660,13 @@
     }
   ],
   "dependency_security_approved": true,
-  "prepared": "2026-11-24",
-  "runtime_snapshot_sha256": "84e8a170997ec0a6bfa73fe7f69c46523371617ef0c812c5ff84b4f2b4774f4d",
+  "prepared": "2026-12-08",
+  "runtime_snapshot_sha256": "ba1319bdb73cd6e37d392a58fd82c141f72e4e856d94533b6ead51b3d3c55dcc",
   "release_authorization": {
     "repository": "JZSAWYER/intern-agent",
-    "version": "0.2.15",
+    "version": "0.2.16",
     "license": "MIT",
-    "maintained_source_commit": "42b111f745f5adef85b872de58004777af9bd637",
+    "maintained_source_commit": "3b149923449d57c9e32988796672893026192076",
     "owner_authorized_clean_product_release": true,
     "release_channel": "public",
     "public_visibility_hold": false

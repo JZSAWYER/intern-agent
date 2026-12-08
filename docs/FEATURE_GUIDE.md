@@ -4,7 +4,7 @@ For a short overview and the setup sequence, start with the
 [project README](../README.md). Use [installation](INSTALL.md) for the full
 commands, prerequisites and account setup, then return here for feature details.
 
-## Installable product 0.2.15
+## Installable product 0.2.16
 
 Use `/ultrafast on|off|status` to select or inspect the separate, account/model
 catalogue-gated speed tier. Exact verification, portable preferences and native
@@ -104,6 +104,11 @@ them. Native after-reply completion requires its separate receipt.
 **Limits:** this is an operator workflow, not a new Feishu upgrade command.
 Model listing does not establish inference access. Unknown UI states, busy
 turns and drafts defer replacement; they must never trigger forced interruption.
+
+For an attached Debug console that still rejects Feishu `/model` changes, see
+[native model selection](CODEX_UPGRADES.md#change-the-model-of-an-attached-native-debug-console).
+Its own backend catalogue/version and completion receipt must be checked;
+the shared catalogue can already be newer than that terminal.
 
 ## Persistent goals and questions
 

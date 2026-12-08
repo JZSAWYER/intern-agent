@@ -3,7 +3,7 @@
   "product": "intern-agent",
   "display_name": "Intern Agent",
   "repository": "JZSAWYER/intern-agent",
-  "version": "0.2.15",
+  "version": "0.2.16",
   "extension": {
     "publisher": "intern-agent",
     "name": "intern-agent",
@@ -21,9 +21,9 @@
   ],
   "final_handoff": {
     "approved": true,
-    "source_commit": "42b111f745f5adef85b872de58004777af9bd637",
+    "source_commit": "3b149923449d57c9e32988796672893026192076",
     "repository": "JZSAWYER/intern-agent",
-    "version": "0.2.15",
+    "version": "0.2.16",
     "channel": "public"
   },
   "gates": {

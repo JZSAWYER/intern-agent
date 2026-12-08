@@ -1,5 +1,32 @@
 # Feature and fix record
 
+## 0.2.16 — Native model selection and safe upgrade handoff guidance
+
+Imports maintained documentation commit `3b149923449d57c9e32988796672893026192076`.
+Distinguishes the shared catalogue from the exact attached native backend,
+documents native model/effort syntax, and requires an authorized after-reply
+upgrade handoff with exact-thread acknowledgement and native observation.
+Preparation, catalogue listing and managed-fleet checks do not prove native
+completion or inference access. Original conversations and speed survive.
+
+The backend, tests, editor script, dependencies, skills and workflow remain
+unchanged from 0.2.15. Historical diagnosis/rollback observations are attributed
+to the maintained record. This release changes no live models or services.
+
+## 2026-12-08 — Diagnose native Debug model selection separately
+
+The maintained development record reports an older attached native backend
+whose catalogue/protocol lagged the shared model listing after an earlier
+cold-read timeout and rollback. This is an attributed historical observation;
+the public release operator did not inspect private terminal records or
+independently repeat that diagnosis.
+
+The guide requires checking the exact backend and completing a bounded,
+authorized handoff after reply upload/delivery. Success requires its own
+private native completion receipt, exact-thread settings acknowledgement
+and observation. No new native Feishu model-write adapter or global default
+is added. See [native model selection](CODEX_UPGRADES.md#change-the-model-of-an-attached-native-debug-console).
+
 ## 0.2.15 — Reviewed research goal replacement guidance
 
 Imports maintained documentation commit `42b111f745f5adef85b872de58004777af9bd637`.

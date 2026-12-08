@@ -1,8 +1,8 @@
 {
   "schema": "intern-agent.runtime-baseline.v1",
-  "observed": "2026-11-24",
-  "snapshot_sha256": "84e8a170997ec0a6bfa73fe7f69c46523371617ef0c812c5ff84b4f2b4774f4d",
-  "source_commit": "42b111f745f5adef85b872de58004777af9bd637",
+  "observed": "2026-12-08",
+  "snapshot_sha256": "ba1319bdb73cd6e37d392a58fd82c141f72e4e856d94533b6ead51b3d3c55dcc",
+  "source_commit": "3b149923449d57c9e32988796672893026192076",
   "runtime_files": [
     {
       "path": "intern_personal/__init__.py",
@@ -330,7 +330,7 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "11b1e593f4ebc85993e4933328ab6fbf6c2488613585e5520237bd6be97b8db5"
+      "sha256": "e3d92e99db48f1b276bd3092f84d90ace30bea8a9395e0fbcdbc2931d5321cb0"
     },
     {
       "path": "docs/CLEAN_PUBLICATION.md",
@@ -338,7 +338,7 @@
     },
     {
       "path": "docs/CODEX_UPGRADES.md",
-      "sha256": "bcbbfc9286120dc30f799b4f5bb4b801f256a303282f99d38af83392215d576f"
+      "sha256": "78b7491968157365340e67236575826a1bf080fd16416a654e73918a27d54561"
     },
     {
       "path": "docs/CONTRIBUTING.md",
@@ -354,7 +354,7 @@
     },
     {
       "path": "docs/DEPLOYMENT_PARITY.md",
-      "sha256": "04e39301e7b931202369e96bd432c1c75b9e4c09acca28955d0df2d8f14d5f04"
+      "sha256": "8cd2145820d5ee370e9039e837d0eb69b581524d538579e6974d08771d748a89"
     },
     {
       "path": "docs/DEVELOPMENT_WORKFLOW.md",
@@ -362,7 +362,7 @@
     },
     {
       "path": "docs/DISTRIBUTION.md",
-      "sha256": "47cc9f7506d38533da3b0c346de4ae939d767f1c7d14d0e19b0d4601a2030cff"
+      "sha256": "dc63ca95a58f17b868b5a6e2e12d4c3339d055d5daafcaf00892eae3cad00f76"
     },
     {
       "path": "docs/EDITOR_TEAMS.md",
@@ -374,7 +374,7 @@
     },
     {
       "path": "docs/FEATURE_GUIDE.md",
-      "sha256": "a880bf97be11b34dcf13a96a9d59f1a1cf694b17dd04014b3df9fd275cdc95c0"
+      "sha256": "b0c608971cc81434c95b61520bbe286cc242f2ba8fde632db5ddf04437c461b5"
     },
     {
       "path": "docs/FILE_TRANSFER.md",
@@ -386,7 +386,7 @@
     },
     {
       "path": "docs/FRONTEND_READINESS.md",
-      "sha256": "6e37ea4a5c73ab1ce2c274c44fcd8f3eb28a293c0ad280b83c66e548e303901e"
+      "sha256": "d974bd8dfadb4f8ba05e4c4875dadcb9793e37f1a25c15fb440afdc01eab538a"
     },
     {
       "path": "docs/GIT_COMPLETION.md",
@@ -402,7 +402,7 @@
     },
     {
       "path": "docs/LICENSING_PROVENANCE.md",
-      "sha256": "bfc120a959b75e9ae194ac810a668f560a94b077aeeacf2299c6b0f55bd1045b"
+      "sha256": "8d6542b465c14f2fe73a03f95b77098794de8f02486359b6273ece865406fdbb"
     },
     {
       "path": "docs/LIVE.md",
@@ -410,11 +410,11 @@
     },
     {
       "path": "docs/OPEN_SOURCE_AUDIT.md",
-      "sha256": "7f1be660ce2eb7b5151ff50ea07e369597c7ad57ee8891cc0f09a4e68fdf3c50"
+      "sha256": "0b35e2b4dcb1e466cf63079956d6739cca4cec81b9d74a705d51bb5d80ed3cbb"
     },
     {
       "path": "docs/OPEN_SOURCE_HANDOFF.md",
-      "sha256": "634e852836be3900f78a4b61faa24a85720826610f78e28cad8bfa9f9fc31418"
+      "sha256": "0ad1db9426d5878f1178e9dfd9bec3465d7fc42cbec9613a2b91f89893e38277"
     },
     {
       "path": "docs/PERMISSIONS.md",
@@ -474,7 +474,7 @@
     },
     {
       "path": "docs/SOURCE_MANIFEST.md",
-      "sha256": "1d9a6a33ccce25c997aecf9c50561b6691f33b628bf5a0e33673390ba828e040"
+      "sha256": "dd08381934ffa6bbeb763b7d8523b286459bfc6fd17326b27e96f5eb053e6410"
     },
     {
       "path": "docs/TERMINAL.md",
@@ -490,8 +490,8 @@
     "files": [
       {
         "path": "extension/package.json",
-        "sha256": "259fac1f766ccc7ae928a3e34c35ac7077feab34c4f2da5394a7ccef1bc1cdd0",
-        "canonical_sha256": "43dcaa9729ff85e80e4e23879fb3cc517c3b40a43cc3f56d317719a0ca8ae2dc"
+        "sha256": "3d3a0ce971152c2cc91dcdfbc190493f24731a2c9bb9a8d96efce6f3d3cedb46",
+        "canonical_sha256": "e3272a9ccbea170aa0e30ece69b028a4806b7726d082f761473ba05c7fff9275"
       },
       {
         "path": "extension/extension.js",
